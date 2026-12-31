@@ -83,7 +83,7 @@ def transcribe_video(api_key, video_path, output_json=False):
         return None, None
 
 def transcription(vid_p = r"content\fyp_storage\vid2.mp4"):
-    API_KEY = "41542c3055da4775a9de3eab6ae4da55"
+    API_KEY = os.environ["ASSEMBLYAI_API_KEY"]
     VIDEO_PATH = vid_p
 
     formatted_transcript, full_result = transcribe_video(API_KEY, VIDEO_PATH, output_json=True)
